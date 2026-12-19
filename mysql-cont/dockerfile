@@ -1,0 +1,5 @@
+FROM python
+WORKDIR /rohitsharma
+COPY . .
+RUN pip install pymysql
+CMD [ "python", "app.py" ]
